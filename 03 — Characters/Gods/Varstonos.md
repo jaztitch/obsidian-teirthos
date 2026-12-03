@@ -1,0 +1,1 @@
+The God of War. He's been slowly losing power in the world.

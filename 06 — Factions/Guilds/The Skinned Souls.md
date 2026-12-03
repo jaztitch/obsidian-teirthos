@@ -1,0 +1,1 @@
+Despite having a fairly morbid name, this is the leatherworker and hunter's guild within [[Starset Village]]. Their decisions are usually made by popular vote, although such is difficult, as they are currently on strike.

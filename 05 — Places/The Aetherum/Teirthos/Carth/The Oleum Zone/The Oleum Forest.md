@@ -1,0 +1,1 @@
+Located within [[The Oleum Zone]], Eastwards of [[The Oleum Marsh]] and Westward of [[The Bad-Pits]], this forest, much like most of the zone, is a corrupted nightmare, its lifeforms twisted and maddened.

@@ -1,0 +1,1 @@
+This is the performer's guild of [[Starset Village]], their decisions made by multiple elected officials, among whom there is currently a fairly significant power struggle.

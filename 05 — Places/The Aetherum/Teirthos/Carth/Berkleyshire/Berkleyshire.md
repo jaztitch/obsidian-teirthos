@@ -1,0 +1,2 @@
+Population: 2315
+Southwest of [[Nastuga]], between [[Dostolos Forest]] and [[Tulos Forest]], near [[The Dravik Ruins]] and the [[Tulos Deep-Wilds]], stands Berkleyshire, a town built of wood and stone. The town's primary exports tend to come from foraged goods, local wood and various other processed goods. Legend holds that Berkleyshire's continued success is owed to a secret cult, spoke of in hushed tones, located deep within [[The Dravik Ruins]]. [[The Wolfset Wood]], which lies along the town's edge, separates the town from the [[Tulos Deep-Wilds|Deep-Wilds]].

@@ -1,0 +1,1 @@
+The 36 year old wife of [[Patrick McGarrit]], she's been having an affair with a local blacksmith, one [[Colm Baastus]], for just over a year. Standing as 5'8", she has silver-streaked raven black hair and olive-green eyes.

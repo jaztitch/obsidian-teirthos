@@ -1,0 +1,1 @@
+The Goddess of Nature. Her following and power is currently stable.

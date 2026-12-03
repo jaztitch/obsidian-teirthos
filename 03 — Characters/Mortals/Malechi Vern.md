@@ -1,0 +1,1 @@
+Leader of [[The Sharpened Nail]], he is a human male aged at 46 years with blonde hair and strange, lavender colored eyes. With pride, he claims to be a descendant of [[Kit Vern]]. He is a corrupted follower of [[Dostedios]].

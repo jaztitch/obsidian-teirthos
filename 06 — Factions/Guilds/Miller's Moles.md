@@ -1,0 +1,1 @@
+Originally founded by Arthur Miller as a miner's guild that handles most decisions by vote, they are currently on strike due to Trei Kaalst's refusal to pay a properly livable wage.

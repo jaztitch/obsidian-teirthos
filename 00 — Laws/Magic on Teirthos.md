@@ -1,0 +1,9 @@
+Magic on Teirthos is primarily gained through on for three ways: Devotion given to a deity, attunement and devotion to the energies of life, or through soul-bound magic. Soul-bound magic is considered to be arcane, drawing its power from the soul of it's user combined with that of any applicable target. Those who devote themselves to this for of magic should be extremely wary of it's user, as it can easily cause one to age significantly faster, sometimes even shaving several years from their lifespan. All magic users have a "safe zone" of spells that they can cast per day before being forced to face dangerous consequences. This "safe zone" grows with their power. If a magic user wishes, they can exceed their limits, given significant sacrifice. If one's magic comes from piety, they must make a sacrifice befitting their deity's domain. If their magic is drawn from eh energies of life, a sacrifice of blood and/or flesh must be made. Those who use soul-bound magics and those who do not wish to make a sacrifice will take a significant consciousness penalty:
+|X/2(.B)+1|=P Example:
+					 Spell level(X) is x=2
+					 Bonus(B) is +2=B
+					 Penalty(P) is 1.2
+
+A penalty of <= -5 results in a loss of consciousness.
+A penalty of <= -10 results in death.
+A single night's sleep reduces the penalty on the user's base level halved. For example, a player who is level 3 with a -4 penalty will reduce their penalty to -2.5 after a full night's rest. The GM can allow for the rounding of numbers in results. Soul-bound magic, while normally weak, due to being fueled by the user's soul, can be imbued by the death of others nearby(within the past fifteen minutes) or gifted strength by powerful spirits(+.25 other being's level). Magic users are no longer common on Teirthos and users tend to be well-respected and highly sought after, so long as their powers are not fueled by death. That said, they're more often than not feared by most people.

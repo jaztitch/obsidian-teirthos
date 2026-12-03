@@ -1,0 +1,1 @@
+A 28 year old human woman, seamstress, owner and operator of [[The Threaded Bolt]]. She was disowned by her wealthy family after choosing to open her own business, rather than marry [[Trei Kaalst]]. Standing at 5'6" with raven hair and strikingly ice-blue eyes, she's well-loved by the citizens of [[Starset Village]].

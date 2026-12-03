@@ -1,0 +1,1 @@
+Located within [[The Oleum Zone]], Eastwards of [[Nabakaz]], it is said to be home to [[The Singing Dead]]. Many incredibly rare and valuable herbs can only be found here.

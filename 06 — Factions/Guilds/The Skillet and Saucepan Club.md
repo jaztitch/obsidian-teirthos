@@ -1,0 +1,1 @@
+The cook's guild of [[Starset Village]], their leadership is broken into cells that are based on member's specialties. They currently face a material shortage, as fewer and fewer traders have been visiting the village over the past few years.

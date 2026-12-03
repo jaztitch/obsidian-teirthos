@@ -1,0 +1,1 @@
+A historically significant event that resulted in the collapse of Carth's governing bodies as well as how magic operates across the planet of Teirthos. Following the collapse of Damatholos, the crawling fever crept its way across the lands, creating a snowball effect later referred to as "The Great Collapse".

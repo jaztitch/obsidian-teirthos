@@ -1,0 +1,1 @@
+The aristocratic nation of humans. They are led by Baroness Candace Verstone, whose declared focus is to collect all possible knowledge that remains of Teirthos and its inhabitants. They are in an era of prosperity.

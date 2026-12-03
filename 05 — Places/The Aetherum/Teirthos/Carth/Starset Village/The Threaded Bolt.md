@@ -1,0 +1,1 @@
+A tailoring shop within [[Starset Village]] owned and operated by [[Jane Colton]], it's known across [[Carth]] for its high quality clothing, having been given many a good review by many travellers.
