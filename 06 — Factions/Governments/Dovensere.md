@@ -1,1 +1,1 @@
-The dwarven country, they are led by a tribunal council. They are still rebuilding as a result of being run out of "The God's Blades" by the orcs of Oslotuun.
+The dwarven country, they are led by a tribunal council. They are still rebuilding as a result of being run out of [[The God's Blades]] by the [[orcs]] of [[06 — Factions/Governments/Oslotuun]].

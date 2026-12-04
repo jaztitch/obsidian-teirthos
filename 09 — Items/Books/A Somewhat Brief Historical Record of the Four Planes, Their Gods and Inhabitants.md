@@ -1,0 +1,3 @@
+Compiled and written by [[Kit Vern]](644AGC - 776AGC), blessed and deigned by [[Cathaarn]] in the year 655 AGC
+
+In the beginning, there appeared [[Damatholos]]. Beyond [[Damatholos]], there was nothing and within was everything. From the primordial soup of [[Damatholos]] rose [[The Pantheon]], the first of whom was [[Cormith]]. From [[Cormith]]'s touch rose life and from [[Cathaarn]], her reflective self, came beauty. When the two touched, [[Sooni]] sprang to forth into their embrace. The other Deities saw this and began creating their own planes of existence. [[Husgraad]] was the first of the new planes, its very substance that of magic and chaos.

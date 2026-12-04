@@ -1,1 +1,1 @@
-The fourth and largest plane of existence, The Aetherum was created by Cathaarn in response to the soul Crisis. Within this plane exists endless stars, galaxies, planets, etc,. This is the realm in which Teirthos can be found.
+The fourth and largest plane of existence, The Aetherum was created by [[Cathaarn]] in response to [[The Soul Crisis]]. Within this plane exists endless stars, galaxies, planets, etc,. This is the realm in which [[Teirthos]] can be found.
