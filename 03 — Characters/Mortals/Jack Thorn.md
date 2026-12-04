@@ -1,0 +1,1 @@
+A bounty hunter of legendary repute, he is known for being less than friendly and very much driven by his work, his name uttered in no more than a whisper by anyone who doesn't have immediate need of his services. He was once a [[The Bloodletters |Shadowhand]], one of the best. He was cursed by a trap to grow a second face.

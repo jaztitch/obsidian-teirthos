@@ -1,1 +1,1 @@
-Not much is known about Damatholos, one of the four planes of existence. It was the stable magic plane that slowly leaked magic into the physical plane of Teirthos before being destroyed, ending "The Vying Wars".
+Not much is known about Damatholos, one of the four planes of existence. It was the stable magic plane that slowly leaked magic into the physical plane of [[Teirthos]] before being destroyed, ending [[The Vying War]].

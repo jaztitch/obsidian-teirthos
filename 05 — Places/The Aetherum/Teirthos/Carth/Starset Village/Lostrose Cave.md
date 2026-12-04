@@ -1,0 +1,1 @@
+There are 6 goblins and a Goblin boss here.

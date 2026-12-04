@@ -1,1 +1,1 @@
-[[Starset Village]]'s local carpenter's guild, currently led by a single person alongside three hand-picked representatives. Lately, they've been dealing with a rash of ambushes and incursions from a local goblin tribe.
+[[Starset Village]]'s local carpenter's guild, currently led by a single person alongside three hand-picked representatives. Lately, they've been dealing with a rash of ambushes and incursions from a local [[Goblin]] tribe.

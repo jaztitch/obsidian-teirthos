@@ -1,0 +1,1 @@
+An [[Elves|Elven]] [[Vampire]], lover and broodmother of [[Caidwin O'Halloran]].
